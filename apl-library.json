@@ -1,0 +1,20 @@
+{
+  "name": "factorio_rcon_py",
+  "package": "factorio-rcon-py",
+  "version": "1.0.0",
+  "title": "مكتبة factorio_rcon_py — مكتبة factorio_rcon للغة APL للغة APL",
+  "description": "مكتبة factorio_rcon للغة APL. كلمات عربية للغة APL تلف حزمة factorio_rcon.",
+  "entry": "factorio_rcon_py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "factorio-rcon-py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "factorio_rcon_py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-factorio_rcon_py"
+}
